@@ -1,10 +1,10 @@
 # Numo: AI-Powered Math Adventure 🚀
 
-**Numo** (formerly NeuroPlay) is a scientifically grounded, gamified screening tool designed to identify early signs of dyscalculia in children aged 5-10. Unlike traditional clinical assessments, Numo uses a conversational, puzzle-based approach to assess cognitive arithmetic skills in a stress-free environment.
+**Numo** is a scientifically grounded, gamified screening tool designed to identify early signs of dyscalculia in children aged 5-10. Unlike traditional clinical assessments, Numo uses a conversational, puzzle-based approach to assess cognitive arithmetic skills in a stress-free environment.
 
 ![Numo Dashboard](https://via.placeholder.com/800x400?text=Numo+App+Preview)
 
-## ✨ key Features
+## ✨ Key Features
 
 - **Gamified Assessment**: Interactive "Adventure Mode" replaces boring tests with story-driven puzzles.
 - **AI-Driven Adaptation**: An intelligent backend (FastAPI + State Machine) adjusts difficulty in real-time based on the child's performance.
@@ -25,7 +25,7 @@ The project is structured into two main components:
 
 - **`/backend`**:  
   - **Framework**: FastAPI (Python)
-  - **AI Engine**: Google Gemini (via Groq) for generating scientifically valid questions and empathetic feedback.
+  - **AI Engine**: Groq (Llama 3.3 70B Versatile) for generating scientifically valid questions and empathetic feedback.
   - **ML Model**: Scikit-Learn classifier for risk assessment.
   - **Logic**: Custom `DifficultyStateMachine` for adaptive testing.
 
